@@ -1,0 +1,134 @@
+{
+  "name": "Buffett Value Quant 价值投资十派模拟盘",
+  "symbols": [
+    "BRK-B",
+    "SPY",
+    "KO",
+    "AAPL",
+    "MSFT",
+    "JNJ",
+    "PG",
+    "V",
+    "MA",
+    "HD"
+  ],
+  "fee_bps": 7,
+  "allow_short": false,
+  "strategies": [
+    {
+      "id": "01-buffett",
+      "name": "1 巴菲特 Buffett 质量折价",
+      "type": "discount",
+      "params": {
+        "window": 200,
+        "top_n": 5,
+        "gross": 0.95,
+        "proportional": true,
+        "min_score": -0.05
+      }
+    },
+    {
+      "id": "02-munger",
+      "name": "2 芒格 Munger 好公司合理价",
+      "type": "quality_trend",
+      "params": {
+        "window": 200,
+        "mom": 120,
+        "top_n": 4,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "03-graham",
+      "name": "3 格雷厄姆 Graham 安全边际",
+      "type": "discount",
+      "params": {
+        "window": 200,
+        "top_n": 6,
+        "gross": 0.8,
+        "proportional": true,
+        "min_score": 0.05
+      }
+    },
+    {
+      "id": "04-greenblatt",
+      "name": "4 格林布拉特 Greenblatt 神奇公式代理",
+      "type": "discount",
+      "params": {
+        "window": 120,
+        "top_n": 5,
+        "gross": 0.95,
+        "min_score": -0.02
+      }
+    },
+    {
+      "id": "05-piotroski",
+      "name": "5 皮奥特罗斯基 Piotroski 质量筛选代理",
+      "type": "quality_trend",
+      "params": {
+        "window": 120,
+        "mom": 60,
+        "top_n": 5,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "06-templeton",
+      "name": "6 邓普顿 Templeton 极度悲观买入",
+      "type": "rsi_reversion",
+      "params": {
+        "window": 14,
+        "top_n": 4,
+        "gross": 0.85,
+        "proportional": true,
+        "min_score": 0.15
+      }
+    },
+    {
+      "id": "07-klarman",
+      "name": "7 卡拉曼 Klarman 现金为王",
+      "type": "discount",
+      "params": {
+        "window": 250,
+        "top_n": 3,
+        "gross": 0.6,
+        "proportional": true,
+        "min_score": 0.1
+      }
+    },
+    {
+      "id": "08-schloss",
+      "name": "8 施洛斯 Schloss 分散便宜货",
+      "type": "discount",
+      "params": {
+        "window": 150,
+        "top_n": 8,
+        "gross": 0.95,
+        "min_score": 0.0
+      }
+    },
+    {
+      "id": "09-neff",
+      "name": "9 约翰·内夫 Neff 低估值成长代理",
+      "type": "quality_trend",
+      "params": {
+        "window": 150,
+        "mom": 90,
+        "top_n": 6,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "10-dreman",
+      "name": "10 德雷曼 Dreman 逆向投资",
+      "type": "bollinger_reversion",
+      "params": {
+        "window": 50,
+        "top_n": 4,
+        "gross": 0.85,
+        "proportional": true,
+        "min_score": 0.8
+      }
+    }
+  ]
+}
