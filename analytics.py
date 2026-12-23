@@ -101,13 +101,14 @@ def exposure(weights):
         "effective_positions": round(1/hhi,2) if hhi else 0.0,
     }
 
-def summarize(ledger_path=None, trades_path=None, initial=INITIAL):
+def summarize(ledger_path=None, trades_path=None, initial=INITIAL, initials=None):
     """{strategy_id: equity_stats + trade stats}, from the CSV ledgers."""
     ledger=parse_ledger(ledger_path); trades=parse_trades(trades_path); out={}
     for sid,points in ledger.items():
-        stats=equity_stats([eq for _,eq in points],initial)
+        ini=(initials or {}).get(sid,initial)
+        stats=equity_stats([eq for _,eq in points],ini)
         stats.update(trades.get(sid,{"trades":0,"fees":0.0,"turnover_notional":0.0}))
-        stats["fee_drag"]=stats["fees"]/initial if initial else 0.0
+        stats["fee_drag"]=stats["fees"]/ini if ini else 0.0
         stats["last_time"]=points[-1][0] if points else ""
         out[sid]=stats
     return out
