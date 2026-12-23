@@ -1,6 +1,6 @@
 {
   "inception": "2026-12-21T18:36:31.721284+00:00",
-  "runs": 7,
+  "runs": 8,
   "accounts": {
     "01-buffett": {
       "cash": 246.67499999999973,
@@ -10,7 +10,8 @@
         "JNJ": 4.683402023229674,
         "HD": 3.6259541984732824
       },
-      "last_equity": 5007.61
+      "last_equity": 5010.9,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "02-munger": {
       "cash": 496.85000000000036,
@@ -20,12 +21,14 @@
         "V": 2.602088609790792,
         "MA": 1.7071061137160286
       },
-      "last_equity": 5053.14
+      "last_equity": 5080.04,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "03-graham": {
       "cash": 5000.0,
       "positions": {},
-      "last_equity": 5000.0
+      "last_equity": 5000.0,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "04-greenblatt": {
       "cash": 248.67132981931664,
@@ -35,18 +38,20 @@
         "JNJ": 4.667310502116209,
         "HD": 3.6253016578746697
       },
-      "last_equity": 5004.96
+      "last_equity": 5008.21,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "05-piotroski": {
-      "cash": 490.0644641890764,
+      "cash": 489.29126557088875,
       "positions": {
         "BRK-B": 1.5632870716159177,
         "PG": 5.195404952952722,
         "V": 2.0816708878326335,
         "MA": 1.365684890972823,
-        "KO": 9.733948231961664
+        "HD": 2.7560014315227175
       },
-      "last_equity": 5043.08
+      "last_equity": 5068.39,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "06-templeton": {
       "cash": 1143.9099142420546,
@@ -55,22 +60,24 @@
         "JNJ": 5.866874421215451,
         "HD": 5.34634788092412
       },
-      "last_equity": 5016.8
+      "last_equity": 5028.73,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "07-klarman": {
       "cash": 5000.0,
       "positions": {},
-      "last_equity": 5000.0
+      "last_equity": 5000.0,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "08-schloss": {
-      "cash": 248.46967993166345,
+      "cash": 248.04721416865846,
       "positions": {
-        "SPY": 1.630491438568288,
-        "MSFT": 2.58904602489532,
-        "JNJ": 4.669991004184858,
-        "HD": 3.5956273795082665
+        "SPY": 2.172009784652535,
+        "MSFT": 3.4747537334105085,
+        "JNJ": 6.195307357180775
       },
-      "last_equity": 5001.03
+      "last_equity": 5002.6,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "09-neff": {
       "cash": 496.85,
@@ -82,17 +89,188 @@
         "V": 1.734725739860528,
         "MA": 1.1380707424773524
       },
-      "last_equity": 5040.39
+      "last_equity": 5062.73,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
     },
     "10-dreman": {
-      "cash": 702.9734151945306,
+      "cash": 1505.7950767140173,
       "positions": {
-        "MSFT": 3.078835986074707,
-        "JNJ": 6.842696850781881,
-        "KO": 12.297852311807576
+        "MSFT": 3.8454678868324357,
+        "JNJ": 6.842696850781881
       },
-      "last_equity": 5003.94
+      "last_equity": 5010.2,
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00"
+    },
+    "11-short-momentum": {
+      "cash": 4996.850000000002,
+      "positions": {
+        "MSFT": -1.644358206991811,
+        "JNJ": -2.931806188065594,
+        "PG": 4.275209485264778,
+        "V": 1.7011431682090365,
+        "MA": 1.113823891076934,
+        "HD": -2.26510827217541
+      },
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00",
+      "last_equity": 4996.85
+    },
+    "12-short-trend": {
+      "cash": 3196.850000000003,
+      "positions": {
+        "BRK-B": 0.7665119448111399,
+        "SPY": -0.6167163009082175,
+        "KO": 4.797441364605544,
+        "AAPL": 1.3172145303398413,
+        "MSFT": -0.9866149241950867,
+        "JNJ": -1.7590837128393566,
+        "PG": 2.5651256911588667,
+        "V": 1.0206859009254219,
+        "MA": 0.6682943346461604,
+        "HD": 1.3590649633052458
+      },
+      "last_borrow_ts": "2026-12-23T15:34:03+00:00",
+      "last_equity": 4996.85
+    },
+    "13-opt-long-call": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "14-opt-long-put": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "15-opt-short-put-spread": {
+      "cash": 2017.6440950698066,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "SPY",
+          "kind": "put",
+          "side": -1,
+          "strike": 693.1875,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 3.8639,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "put",
+          "side": 1,
+          "strike": 656.7039,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 0.4829,
+          "multiplier": 13.704806686849277
+        }
+      ],
+      "last_equity": 1999.11
+    },
+    "16-opt-short-call-spread": {
+      "cash": 2022.6153579997151,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "SPY",
+          "kind": "call",
+          "side": -1,
+          "strike": 766.1546,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 5.3839,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "call",
+          "side": 1,
+          "strike": 802.6381,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 1.0774,
+          "multiplier": 13.704806686849277
+        }
+      ],
+      "last_equity": 1999.01
+    },
+    "17-opt-iron-condor": {
+      "cash": 2040.2594530695217,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "SPY",
+          "kind": "put",
+          "side": -1,
+          "strike": 693.1875,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 3.8639,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "put",
+          "side": 1,
+          "strike": 656.7039,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 0.4829,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "call",
+          "side": -1,
+          "strike": 766.1546,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 5.3839,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "call",
+          "side": 1,
+          "strike": 802.6381,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 1.0774,
+          "multiplier": 13.704806686849277
+        }
+      ],
+      "last_equity": 1998.12
+    },
+    "18-opt-long-straddle": {
+      "cash": 1810.148557821061,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "SPY",
+          "kind": "call",
+          "side": 1,
+          "strike": 729.671,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 18.1276,
+          "multiplier": 13.704806686849277
+        },
+        {
+          "symbol": "SPY",
+          "kind": "put",
+          "side": 1,
+          "strike": 729.671,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T15:34:03+00:00",
+          "entry_premium": 15.7326,
+          "multiplier": 13.704806686849277
+        }
+      ],
+      "last_equity": 1995.77
     }
   },
-  "last_run": "2026-12-23T07:53:22+00:00"
+  "last_run": "2026-12-23T15:34:03+00:00"
 }
